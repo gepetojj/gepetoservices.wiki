@@ -4,5 +4,5 @@ O GepetoServices pode ser utilizado por qualquer pessoa, respeitando o limite im
 
 ### API's
 
-* Translator
-* Storage
+* [Translator](https://github.com/gepetojj/gepetoservices/wiki/Translator)
+* [Storage](https://github.com/gepetojj/gepetoservices/wiki/Storage)
