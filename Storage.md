@@ -41,7 +41,7 @@
 
 * Método POST
 * Parâmetros do Body
-   * File -> Arquivo a ser feito upload (Somente vídeo, imagem ou texto com até 5MB)
+   * File -> Arquivo a ser feito upload (Somente vídeo, imagem, áudio ou texto com até 5MB)
 * Resposta da API
 
 ```
