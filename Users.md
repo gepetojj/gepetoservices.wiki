@@ -17,7 +17,8 @@
 ```
 {  
    error: Booleano,  
-   message: String [Mensagem enviada pelo servidor]  
+   message: String [Mensagem enviada pelo servidor],  
+   errors: Array<String> [Caso "error" seja "true"]  
 }  
 ```
 
