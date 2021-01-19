@@ -8,3 +8,4 @@ Acesse pelo link: https://gepetoservices.herokuapp.com/
 * [Translator](https://github.com/gepetojj/gepetoservices/wiki/Translator)
 * [Storage](https://github.com/gepetojj/gepetoservices/wiki/Storage)
 * [Status](https://github.com/gepetojj/gepetoservices/wiki/Status)
+* [Users](https://github.com/gepetojj/gepetoservices/wiki/Users)
