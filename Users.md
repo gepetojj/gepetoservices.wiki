@@ -36,9 +36,11 @@
 {  
    error: Booleano,  
    message: String [Mensagem enviada pelo servidor],  
-   token: String [Token JWT, caso "error" seja "false"]  
+   accessToken: String [Token JWT, caso "error" seja "false"]  
 }  
 ```
+* Cookies criados
+   * refreshToken -> Token necessário para segurança.
 
 #### /verify
 
@@ -57,6 +59,8 @@
    user: Objeto [Dados não sensíveis do usuário]  
 }  
 ```
+* Cookies utilizados
+   * refreshToken -> Token necessário para segurança.
 
 #### /confirm
 
@@ -92,3 +96,25 @@
    link: String [Link de acesso para o avatar]  
 }  
 ```
+* Cookies utilizados
+   * refreshToken -> Token necessário para segurança.
+
+#### /change/password
+
+> https://gepetoservices.herokuapp.com/api/users/change/password
+
+* Método PUT
+* Parâmetros do Body
+   * Password -> Senha do usuário (Mínimo de 10 caracteres)
+   * newPassword -> Nova senha do usuário (Mínimo de 10 caracteres)
+   * newPasswordConfirm -> Nova senha do usuário (Mínimo de 10 caracteres)
+* Resposta da API
+
+```
+{  
+   error: Booleano,  
+   message: String [Mensagem enviada pelo servidor],  
+}  
+```
+* Cookies utilizados
+   * refreshToken -> Token necessário para segurança.
